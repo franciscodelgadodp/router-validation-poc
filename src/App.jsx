@@ -69,7 +69,6 @@ function App() {
   };
 
   const handleSubmit2 = (e) => {
-    debugger
     e.preventDefault();
     const isValid = isValidRoutingNumber(routingNumber2);
     if (!isValid) {
